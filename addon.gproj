@@ -1,0 +1,8 @@
+GameProject {
+ ID "SkovmarkFaction"
+ GUID "205C7479E8FD33CA"
+ TITLE "SkovmarkFaction"
+ Dependencies {
+  "58D0FB3206B6F859" "6AEB520BBF23BED9" "9F80F7DAA81F0378"
+ }
+}

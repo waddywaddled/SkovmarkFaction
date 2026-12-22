@@ -1,0 +1,9 @@
+GenericEntity : "{3DAF828CA468AB43}Prefabs/Props/Military/Arsenal/SKV_ArsenalBox.et" {
+ ID "56F2C6D6F7C6DAFA"
+ components {
+  SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+   m_OverwriteArsenalConfig SCR_ArsenalItemListConfig "{7DDAE6D14D34F7D0}" : "{1CE01789C5F263FB}Configs/Arsenal/SKV_ArsenalContent_SkovmarkOnly.conf" {
+   }
+  }
+ }
+}

@@ -1,0 +1,59 @@
+SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Character_SKV_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{B7332BA3C278092E}UI/Textures/EditorPreviews/SKV/Characters/Character_SKV_MG.edds"
+    Name "#AR-Role_MachineGunner"
+    Icon "{EF1F445746A3391A}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_MachineGunner.edds"
+    IconSetName ""
+    m_sFaction "SKV"
+    m_aAuthoredLabels + {
+     TRAIT_SUPPRESSIVE
+    }
+    m_aAutoLabels {
+     SIZE_M ROLE_MACHINEGUNNER
+    }
+   }
+  }
+  SCR_CharacterRankComponent "{528E6D4286AA2D8F}" {
+   m_iRank CORPORAL
+  }
+  CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
+   WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponType MachineGun
+   WeaponTemplate "{33D31C7B4B0568CE}Prefabs/Weapons/MachineGuns/SKV_MG_KgM21.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFDC}" {
+   WeaponTemplate "{60CB5DA2D6B53E09}Prefabs/Weapons/Handguns/SKV_Handgun_PPK.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{139B28C1A8DE1D8A}Prefabs/Characters/HeadGear/SKV_Helmet_Scrim_01.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{B0ACB31DC44C156A}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_Rifleman.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{C0AAB54A7DFB68D1}" {
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et"
+     PrefabsToSpawn {
+      "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{81E01E49702A13DC}" {
+     TargetStorage "Jacket/SKV_Jacket_01.et"
+     PrefabsToSpawn {
+      "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et" "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et"
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+GenericEntity : "{244001E4862FDAAF}Prefabs/Systems/DeployableRadios/DeployableItemRadioReplacementFIA.et" {
+ ID "323BD6CD370A80AE"
+ components {
+  FactionAffiliationComponent "{5E2283355BC41BEA}" {
+   "faction affiliation" "SKV"
+  }
+ }
+}

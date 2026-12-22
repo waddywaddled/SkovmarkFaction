@@ -1,0 +1,50 @@
+SCR_LoadoutManager : "{AA4E7419A1FF65B0}Prefabs/MP/Managers/Loadouts/LoadoutManager_Base.et" {
+ ID "56B2B47708C4F23A"
+ m_aPlayerLoadouts {
+  SCR_FactionPlayerLoadout "{70E74873B459B178}" {
+   m_sLoadoutName "#AR-Role_Rifleman"
+   m_sLoadoutResource "{6B47B5E1115E7464}Prefabs/Characters/Factions/SKV/Character_SKV_Rifleman.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{43E3CFE3D64028C4}" {
+   m_sLoadoutName "#AR-Role_SquadLeader"
+   m_sLoadoutResource "{672B0CF0A5714B09}Prefabs/Characters/Factions/SKV/Character_SKV_SL.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{3089E89F83B6C93A}" {
+   m_sLoadoutName "#AR-Role_PlatoonLeader"
+   m_sLoadoutResource "{53AD9E7C380970CB}Prefabs/Characters/Factions/SKV/Character_SKV_Officer.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{19D82BC45D8F4E28}" {
+   m_sLoadoutName "#AR-Role_MachineGunner"
+   m_sLoadoutResource "{FE8485276603F1C1}Prefabs/Characters/Factions/SKV/Character_SKV_MG.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{FE91528525F6634F}" {
+   m_sLoadoutName "#AR-Role_AssistantMachineGunner"
+   m_sLoadoutResource "{9B9F08162878B6F1}Prefabs/Characters/Factions/SKV/Character_SKV_AMG.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{B4D4D299790C56F7}" {
+   m_sLoadoutName "#AR-Role_AntiTank"
+   m_sLoadoutResource "{A6E731192A00F898}Prefabs/Characters/Factions/SKV/Character_SKV_AT.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{E8539DA0C59224F1}" {
+   m_sLoadoutName "#AR-Role_Medic"
+   m_sLoadoutResource "{62ABA51AD1F50043}Prefabs/Characters/Factions/SKV/Character_SKV_Medic.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{E2FCEEA5B4FE91DD}" {
+   m_sLoadoutName "#AR-Role_Crew"
+   m_sLoadoutResource "{75EE0B273D8AC8D6}Prefabs/Characters/Factions/SKV/Character_SKV_Crew.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_PlayerArsenalLoadout "{B5B4CDF3140B00C2}" {
+   m_sLoadoutName "#AR-Loadout_Editor_SavedArsenalLoadout_Name"
+   m_sLoadoutResource "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Character_SKV_Base.et"
+   m_sAffiliatedFaction "SKV"
+  }
+ }
+}

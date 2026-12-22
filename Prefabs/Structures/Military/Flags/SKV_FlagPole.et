@@ -1,0 +1,8 @@
+GenericEntity : "{160E4E4110803F26}Prefabs/Structures/Military/Flags/FlagPole_02/FlagPole_02_V1_FIA.et" {
+ ID "50C6D20663830070"
+ components {
+  SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+   m_sDefaultMaterial "{7AEA733AD8ACD44C}Assets/Props/Flags/Data/SKV_Flag.emat"
+  }
+ }
+}

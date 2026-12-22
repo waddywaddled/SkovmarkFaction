@@ -1,0 +1,7 @@
+GenericEntity : "{8FA7FC0B8D21ABFC}Prefabs/Props/Military/Arsenal/WeaponRacks/FIA/WeaponRackStandArsenal_FIA.et" {
+ components {
+  SCR_FactionAffiliationComponent "{5A50E7661D447924}" {
+   "faction affiliation" "SKV"
+  }
+ }
+}

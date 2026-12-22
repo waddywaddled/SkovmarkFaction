@@ -1,0 +1,25 @@
+GenericEntity : "{E83944C37C6FA465}PrefabsEditable/Auto/Props/Military/Compositions/FIA/E_ArsenalBox_FIA.et" {
+ ID "7D1C1316B7CC2103"
+ components {
+  SCR_EditableSystemComponent "{5D64773494F5BBAB}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Skovmark arsenal (Skovmark items only)"
+    Description "Only Skovmark weapons, uniforms, webbing and gear."
+    m_sFaction "SKV"
+    m_aAuthoredLabels {
+     TRAIT_ARSENAL ENTITYTYPE_SYSTEM FACTION_SKV
+    }
+    m_aAutoLabels {
+     THEME_MILITARY SIZE_S TRAIT_REARMING
+    }
+   }
+  }
+  SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+   "faction affiliation" "SKV"
+  }
+  SCR_ArsenalComponent "{56F2C6D1431AD9AF}" {
+   m_OverwriteArsenalConfig SCR_ArsenalItemListConfig "{FBCED893BE00EDE9}" : "{1CE01789C5F263FB}Configs/Arsenal/SKV_ArsenalContent_SkovmarkOnly.conf" {
+   }
+  }
+ }
+}

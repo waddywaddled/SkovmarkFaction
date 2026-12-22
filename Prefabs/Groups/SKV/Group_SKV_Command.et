@@ -1,0 +1,30 @@
+SCR_AIGroup : "{9ECB85B3004070F7}Prefabs/Groups/SKV/Group_SKV_Base.et" {
+ ID "0000000000000001"
+ components {
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    m_Image "{C99DA294C1D12C23}UI/Textures/EditorPreviews/SKV/Groups/Group_SKV_Command.edds"
+    Name "Command Section"
+    m_aAutoLabels {
+     GROUPSIZE_SMALL
+    }
+    m_bUseUIInfoName 1
+    m_MilitarySymbol SCR_MilitarySymbol "{5DA097D8927620B3}" {
+     m_Identity INDFOR
+     m_Dimension LAND
+     m_Icons INFANTRY
+     m_Amplifier SECTION
+    }
+   }
+  }
+  SCR_GroupIdentityComponent "{56366C5C50AD3CF2}" {
+   m_MilitarySymbol SCR_MilitarySymbol "{56366C5C4E32A359}" {
+    m_Icons INFANTRY
+    m_Amplifier SECTION
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{53AD9E7C380970CB}Prefabs/Characters/Factions/SKV/Character_SKV_Officer.et" "{672B0CF0A5714B09}Prefabs/Characters/Factions/SKV/Character_SKV_SL.et" "{62ABA51AD1F50043}Prefabs/Characters/Factions/SKV/Character_SKV_Medic.et"
+ }
+}

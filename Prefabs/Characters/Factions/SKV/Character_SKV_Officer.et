@@ -1,0 +1,52 @@
+SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Character_SKV_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{46A8A73AFF88B175}UI/Textures/EditorPreviews/SKV/Characters/Character_SKV_Officer.edds"
+    Name "#AR-Role_PlatoonLeader"
+    Icon "{A26C465A6AE2AA17}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_Leader.edds"
+    IconSetName "Character_Leader"
+    m_sFaction "SKV"
+    m_aAuthoredLabels + {
+     ROLE_LEADER
+    }
+    m_aAutoLabels {
+     SIZE_M
+    }
+   }
+  }
+  SCR_CharacterRankComponent "{528E6D4286AA2D8F}" {
+   m_iRank LIEUTENANT
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFDC}" {
+   WeaponTemplate "{60CB5DA2D6B53E09}Prefabs/Weapons/Handguns/SKV_Handgun_PPK.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{55EB2D3A51C3B059}Prefabs/Characters/HeadGear/SKV_GarrisonCap_01.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{3B0A299752AE392C}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_SMG.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{39786E23981DA9F0}" {
+     TargetStorage "Jacket/SKV_Jacket_01.et"
+     PrefabsToSpawn {
+      "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et" "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et" "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et" "{243948B23D90BECB}Prefabs/Items/Equipment/Binoculars/Binoculars_B8/Binoculars_B8.et"
+     }
+    }
+    ItemsInitConfigurationItem "{DAEECB738392616D}" {
+     TargetStorage "Pants/SKV_Pants_01.et"
+     PrefabsToSpawn {
+      "{540C08AD5F21A5FA}Prefabs/Items/Equipment/Radios/Radio_R148_FIA.et"
+     }
+    }
+   }
+  }
+ }
+}

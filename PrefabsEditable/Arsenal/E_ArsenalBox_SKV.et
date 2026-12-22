@@ -1,0 +1,21 @@
+GenericEntity : "{E83944C37C6FA465}PrefabsEditable/Auto/Props/Military/Compositions/FIA/E_ArsenalBox_FIA.et" {
+ ID "7C890C546E914FEA"
+ components {
+  SCR_EditableSystemComponent "{5D64773494F5BBAB}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Skovmark arsenal"
+    Description "Skovmark faction arsenal: SKV weapons, uniforms, webbing and gear plus generic equipment."
+    m_sFaction "SKV"
+    m_aAuthoredLabels {
+     TRAIT_ARSENAL ENTITYTYPE_SYSTEM FACTION_SKV
+    }
+    m_aAutoLabels {
+     THEME_MILITARY SIZE_S TRAIT_REARMING
+    }
+   }
+  }
+  SCR_FactionAffiliationComponent "{5A50E7655452A21D}" {
+   "faction affiliation" "SKV"
+  }
+ }
+}

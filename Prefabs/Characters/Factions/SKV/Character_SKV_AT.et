@@ -1,0 +1,55 @@
+SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Character_SKV_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{68498F439242D871}UI/Textures/EditorPreviews/SKV/Characters/Character_SKV_AT.edds"
+    Name "#AR-Role_AntiTank"
+    Icon "{00B30C29FAF85E1C}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_AntiTank.edds"
+    IconSetName ""
+    m_sFaction "SKV"
+    m_aAuthoredLabels + {
+     TRAIT_ARMORPIERCING
+    }
+    m_aAutoLabels {
+     SIZE_M ROLE_ANTITANK
+    }
+   }
+  }
+  CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
+   WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{249D0F45CCDA7699}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_LateF.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFB7}" {
+   WeaponTemplate "{DF5B69578357B867}Prefabs/Weapons/Launchers/SKV_Launcher_PZF44.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{6D5FEE1BED3CAD3A}Prefabs/Characters/HeadGear/SKV_Helmet_01.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab "{AC08574BE736D6D0}Prefabs/Characters/Backpacks/SKV_Backpack_01.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{A358E35CC4DEE1CA}" {
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et"
+     PrefabsToSpawn {
+      "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{ED01A406799F1838}" {
+     TargetStorage "Back/SKV_Backpack_01.et"
+     PrefabsToSpawn {
+      "{D90B304CF4F0BF60}Prefabs/Weapons/Ammo/SKV_Ammo_Rocket_PZF44.et" "{D90B304CF4F0BF60}Prefabs/Weapons/Ammo/SKV_Ammo_Rocket_PZF44.et"
+     }
+    }
+   }
+  }
+ }
+}

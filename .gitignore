@@ -1,0 +1,35 @@
+# Enfusion / Workbench cache & generated metadata
+.cache/
+*.meta
+*.c.meta
+*.edds.meta
+*.xob.meta
+*.ct.meta
+*.conf.meta
+
+# Logs, crash dumps, and temp files
+*.log
+*.rpt
+*.mdmp
+*.dmp
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local Workbench / user workspace overrides
+*.user
+*.layout
+.vs/
+.vscode/
+.idea/
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Optional: ignore raw DCC backups if keeping .blend/.fbx in repo
+*.blend1
+*.blend2

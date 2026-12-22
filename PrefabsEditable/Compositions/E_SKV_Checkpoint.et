@@ -1,0 +1,74 @@
+GenericEntity : "{3BA9D94C4EE9B33B}Prefabs/Compositions/Slotted/CompositionBase.et" {
+ ID "4F6F51E922C8E014"
+ components {
+  SCR_EditableEntityComponent "{6D4242B4991C9C06}" : "{8B8F72167C615EAA}Prefabs/Editor/Components/Compositions_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{EFA55BFF7A168691}UI/Textures/EditorPreviews/SKV/Compositions/E_SKV_Checkpoint.edds"
+    Name "Skovmark checkpoint"
+    Description "Road checkpoint with dragon's teeth, stop sign, sandbag position and Skovmark flag."
+    m_sFaction "SKV"
+    m_aAuthoredLabels {
+     ENTITYTYPE_COMPOSITION TRAIT_FORTIFICATION FACTION_SKV
+    }
+   }
+  }
+  SCR_EditorLinkComponent "{403594A630CC1675}" {
+   m_aEntries {
+   SCR_EditorLinkEntry "{A85B2806E8170FE2}" {
+    m_Prefab "{A76FBE3B139F227A}PrefabsEditable/Auto/Structures/Signs/Military/E_SignCheckpoint_01_stop.et"
+    m_vPosition -3 0 3.2
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{1A14ED423E719377}" {
+    m_Prefab "{3943B33365846337}PrefabsEditable/Auto/Structures/Military/Fortifications/E_Dragontooth_01_V3.et"
+    m_vPosition 1.6 0 -2.2
+    m_vAngles 0 -78 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{8E7A325A75C02949}" {
+    m_Prefab "{3943B33365846337}PrefabsEditable/Auto/Structures/Military/Fortifications/E_Dragontooth_01_V3.et"
+    m_vPosition -1.2 0 2
+    m_vAngles 0 -40 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{36AE034F5955CA4C}" {
+    m_Prefab "{3943B33365846337}PrefabsEditable/Auto/Structures/Military/Fortifications/E_Dragontooth_01_V3.et"
+    m_vPosition 2.8 0 1
+    m_vAngles 0 15 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{1CDD7C09A3C8AFCC}" {
+    m_Prefab "{B5AFD959449C1627}PrefabsEditable/Auto/Compositions/Misc/SubCompositions/E_Sandbag_Barricade_FIA_06.et"
+    m_vPosition 5.2 0 -0.5
+    m_vAngles 0 -90 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{F11C79CA1F51D4EB}" {
+    m_Prefab "{7AAF6A77464FDD99}Prefabs/Structures/Military/Flags/SKV_FlagPole.et"
+    m_vPosition 5.6 0 -3.6
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{A16ADE9C7FD3226C}" {
+    m_Prefab "{157E18D526C3A7E6}Prefabs/Compositions/Misc/SubCompositions/CrateWooden_Stacked_02.et"
+    m_vPosition 6.2 0 2.6
+    m_vAngles 0 20 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{5C44D9B574CCE1CE}" {
+    m_Prefab "{F0AC39FB028EE442}PrefabsEditable/Auto/Systems/Compositions/PatrolPoint/E_PatrolPoint_ObservationPoint.et"
+    m_vPosition -2.6 0 -0.4
+    m_vAngles 0 -75 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{B442E6CC6165AACF}" {
+    m_Prefab "{F0AC39FB028EE442}PrefabsEditable/Auto/Systems/Compositions/PatrolPoint/E_PatrolPoint_ObservationPoint.et"
+    m_vPosition 1.8 0 -3.9
+    m_vAngles 0 -103 0
+    m_fScale 1
+   }
+   }
+  }
+ }
+}

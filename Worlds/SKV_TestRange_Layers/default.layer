@@ -1,0 +1,115 @@
+GenericEntity : "{0040BDB06F3ED0AE}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_Late.et" {
+ coords 1185.233 38 2836.739
+}
+GenericEntity : "{249D0F45CCDA7699}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_LateF.et" {
+ coords 1185.047 38 2835.312
+}
+GenericEntity : "{31BAE03DDC9F1F88}Prefabs/Weapons/SMGs/SKV_SMG_CarlGustavM45.et" {
+ coords 1184.294 38.017 2835.013
+}
+GenericEntity : "{33D31C7B4B0568CE}Prefabs/Weapons/MachineGuns/SKV_MG_KgM21.et" {
+ coords 1182.366 38.017 2836.166
+}
+$grp GenericEntity : "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" {
+ {
+  coords 1182.236 38.017 2834.645
+ }
+ {
+  coords 1181.466 38 2834.146
+ }
+ {
+  coords 1181.605 38 2834.658
+ }
+ {
+  coords 1189.439 38 2837.916
+ }
+ {
+  coords 1189.169 38 2837.706
+ }
+ {
+  coords 1189.948 38 2837.468
+ }
+ {
+  coords 1189.427 38 2837.139
+ }
+ {
+  coords 1188.972 38 2836.975
+ }
+ {
+  coords 1188.909 38 2838.048
+ }
+}
+GenericEntity : "{6EAD9EEE5705B68A}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_base.et" {
+ coords 1181.926 38 2838.765
+}
+$grp GenericEntity : "{B2FBBC2B0951AF11}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_KgM21_40rnd.et" {
+ {
+  coords 1190.858 38 2837.292
+ }
+ {
+  coords 1190.46 38 2837.079
+ }
+ {
+  coords 1190.759 38 2837.886
+ }
+ {
+  coords 1190.377 38 2837.839
+ }
+}
+$grp GenericEntity : "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" {
+ {
+  coords 1183.799 38 2837.573
+ }
+ {
+  coords 1188.398 38 2836.974
+ }
+ {
+  coords 1188.461 38 2837.669
+ }
+ {
+  coords 1188.65 38 2837.668
+ }
+ {
+  coords 1188.702 38 2837.14
+ }
+ {
+  coords 1188.435 38 2837.225
+ }
+}
+$grp Projectile : "{D90B304CF4F0BF60}Prefabs/Weapons/Ammo/SKV_Ammo_Rocket_PZF44.et" {
+ {
+  coords 1148.291 38 2809.901
+ }
+ {
+  coords 1148.725 38 2810.024
+ }
+ {
+  coords 1148.463 38 2810.394
+ }
+}
+$grp GenericEntity : "{DF5B69578357B867}Prefabs/Weapons/Launchers/SKV_Launcher_PZF44.et" {
+ {
+  coords 1183.191 38 2836.128
+ }
+ {
+  coords 1148.014 38 2809.783
+ }
+}
+$grp GenericEntity : "{F7F50B1D3D16F8B8}Prefabs/Weapons/Grenades/SKV_Grenade_01.et" {
+ {
+  coords 1181.379 38.041 2835.603
+  angles 0 41.927 0
+ }
+ {
+  coords 1181.014 38.041 2835.43
+  angles 0 41.927 0
+ }
+ {
+  coords 1181.242 38.041 2835.759
+  angles 0 41.927 0
+ }
+ {
+  coords 1181.336 38.041 2835.286
+  angles 0 41.927 0
+ }
+}

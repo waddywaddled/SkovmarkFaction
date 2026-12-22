@@ -1,0 +1,104 @@
+GenericEntity : "{3BA9D94C4EE9B33B}Prefabs/Compositions/Slotted/CompositionBase.et" {
+ ID "485D4A1BF3234B38"
+ components {
+  SCR_EditableEntityComponent "{E5D4EA8C80338A14}" : "{8B8F72167C615EAA}Prefabs/Editor/Components/Compositions_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{1C66BFED097B2A80}UI/Textures/EditorPreviews/SKV/Compositions/E_SKV_FOB_Small.edds"
+    Name "Skovmark FOB (small)"
+    Description "FIA tent with Skovmark spawn point, arsenal, ammunition box, medical box, healing area and flag."
+    m_sFaction "SKV"
+    m_aAuthoredLabels {
+     ENTITYTYPE_COMPOSITION TRAIT_SERVICE TRAIT_REARMING FACTION_SKV
+    }
+   }
+  }
+  SCR_EditorLinkComponent "{EB577B159CEF4327}" {
+   m_aEntries {
+   SCR_EditorLinkEntry "{DA57536DAC722384}" {
+    m_Prefab "{172DD50ACF177B9E}Prefabs/Props/Military/Furniture/ChairMilitary_USSR_01.et"
+    m_vPosition -2.077 0.18 0.088
+    m_vAngles 0 -76.456 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{6BA4C793F0DA2D91}" {
+    m_Prefab "{335F55E7E294F9FC}Prefabs/Compositions/Misc/SubCompositions/Furniture/Cabinet_Books_USSR_01.et"
+    m_vPosition 2.457 0.175 0.057
+    m_vAngles 0 -90.855 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{1D77EFCF8701BF3E}" {
+    m_Prefab "{5BA401397169153B}Prefabs/Compositions/Misc/SubCompositions/Furniture/Table_Desk_USSR_02.et"
+    m_vPosition -2.336 0.193 -0.142
+    m_vAngles 0 95.405 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{C3F9A9F8BBA94885}" {
+    m_Prefab "{696CCAF19810C822}Prefabs/Compositions/Misc/CustomEntities/DestructionEntities/TentFIA_01_CompositionDestruction.et"
+    m_vPosition 0 0 0
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{0A678B9E66B66BC7}" {
+    m_Prefab "{7C3EFFFA50FEA60C}Prefabs/Compositions/Misc/SubCompositions/Furniture/Cabinet_Stack_USSR_01.et"
+    m_vPosition -2.377 0.177 -2.416
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{4D22F9B5A3E75CEA}" {
+    m_Prefab "{EB9852D83BBE9094}PrefabsEditable/Arsenal/E_ArsenalBox_SKV.et"
+    m_vPosition -2.6 0 5
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{4B31E82D457C7B27}" {
+    m_Prefab "{F3EECB02ED993112}PrefabsEditable/Arsenal/E_AmmoBoxArsenal_Ammunition_SKV.et"
+    m_vPosition -1.2 0 5.3
+    m_vAngles 0 8 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{D09F9B9554EE4252}" {
+    m_Prefab "{B444E8058F8819EF}PrefabsEditable/Arsenal/E_AmmoBoxArsenal_Medical_SKV.et"
+    m_vPosition 1.4 0 5.2
+    m_vAngles 0 -6 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{16EB01CE077877C0}" {
+    m_Prefab "{F161BC650B2BD9D4}PrefabsEditable/SupportStationSystems/E_SupportStationSystem_Heal.et"
+    m_vPosition 1 0 6
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{8DEE344EBBA3EF58}" {
+    m_Prefab "{D059C36B850E284B}PrefabsEditable/SpawnPoints/E_SpawnPoint_SKV.et"
+    m_vPosition 0 0 9
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{679A0391F2E67B40}" {
+    m_Prefab "{7AAF6A77464FDD99}Prefabs/Structures/Military/Flags/SKV_FlagPole.et"
+    m_vPosition 4.6 0 4.4
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{A30D70411F3F4898}" {
+    m_Prefab "{792A2C359A0728C8}Prefabs/Compositions/Misc/SubCompositions/CrateWooden_Stacked_01.et"
+    m_vPosition -4.8 0 -1
+    m_vAngles 0 90 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{C72188B29956DF05}" {
+    m_Prefab "{B5AFD959449C1627}PrefabsEditable/Auto/Compositions/Misc/SubCompositions/E_Sandbag_Barricade_FIA_06.et"
+    m_vPosition -6.5 0 6
+    m_vAngles 0 90 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{FD7592B61618A30A}" {
+    m_Prefab "{B5AFD959449C1627}PrefabsEditable/Auto/Compositions/Misc/SubCompositions/E_Sandbag_Barricade_FIA_06.et"
+    m_vPosition 6.5 0 6
+    m_vAngles 0 -90 0
+    m_fScale 1
+   }
+   }
+  }
+ }
+}

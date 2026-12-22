@@ -1,0 +1,28 @@
+GenericEntity : "{D069490ED407EE4E}PrefabsEditable/Auto/Props/Military/Arsenal/AmmoBoxes/FIA/E_AmmoBoxArsenal_Medical_FIA.et" {
+ ID "953C7936256B8242"
+ components {
+  SCR_EditableSystemComponent "{58DCB53266CBCB61}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{58D2A1BEBFDC56CC}" {
+    Name "Skovmark medical box"
+    Description "Skovmark field dressings, tourniquets, morphine, saline and medical kits."
+    m_sFaction "SKV"
+    m_aAuthoredLabels {
+     TRAIT_ARSENAL TRAIT_MEDICAL FACTION_SKV
+    }
+    m_aAutoLabels {
+     ENTITYTYPE_SYSTEM SIZE_S TRAIT_REARMING
+    }
+   }
+  }
+  SCR_FactionAffiliationComponent "{5A50E7650A1AE9EC}" {
+   "faction affiliation" "SKV"
+  }
+  UniversalInventoryStorageComponent "{58A17A341AB8F069}" {
+   Attributes SCR_ItemAttributeCollection "{58A17A346E386320}" {
+    ItemDisplayName SCR_InventoryUIInfo "{58A17A3474A3430E}" {
+     Name "Skovmark medical box"
+    }
+   }
+  }
+ }
+}

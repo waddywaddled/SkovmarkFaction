@@ -1,0 +1,92 @@
+GenericEntity : "{3BA9D94C4EE9B33B}Prefabs/Compositions/Slotted/CompositionBase.et" {
+ ID "C50965E9D0F95F15"
+ components {
+  SCR_EditableEntityComponent "{81553AAAAD826BAA}" : "{8B8F72167C615EAA}Prefabs/Editor/Components/Compositions_SCR_EditableEntityComponent.ct" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{F1799B7C8C4949B3}UI/Textures/EditorPreviews/SKV/Compositions/E_SKV_AidStation.edds"
+    Name "Skovmark aid station"
+    Description "FIA medical tent with a Skovmark medical box and a healing area."
+    m_sFaction "SKV"
+    m_aAuthoredLabels {
+     ENTITYTYPE_COMPOSITION TRAIT_MEDICAL TRAIT_SERVICE FACTION_SKV
+    }
+   }
+  }
+  SCR_EditorLinkComponent "{50D0600EB5E2F200}" {
+   m_aEntries {
+   SCR_EditorLinkEntry "{8CB1911DB1B6C177}" {
+    m_Prefab "{1359D393ED1D1A3F}Prefabs/Props/Garbage/Medical/GarbageMedicalUSSR_01.et"
+    m_vPosition 1.928 0.184 0.893
+    m_vAngles 0 -62.941 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{B7D9879327CA9B16}" {
+    m_Prefab "{172DD50ACF177B9E}Prefabs/Props/Military/Furniture/ChairMilitary_USSR_01.et"
+    m_vPosition 0.749 0.17 -2.182
+    m_vAngles 0 -20.576 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{21E7873A5F16B831}" {
+    m_Prefab "{335F55E7E294F9FC}Prefabs/Compositions/Misc/SubCompositions/Furniture/Cabinet_Books_USSR_01.et"
+    m_vPosition 2.406 0.167 -0.075
+    m_vAngles 0 -90 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{956DF103560D2697}" {
+    m_Prefab "{830C68F808E00B67}Prefabs/Compositions/Misc/SubCompositions/Furniture/Table_Desk_USSR_04.et"
+    m_vPosition 1.128 0.184 -2.353
+    m_vAngles 0 -2.493 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{C624CB352389466C}" {
+    m_Prefab "{B898D2A1F45058F6}Prefabs/Props/Garbage/Military/Food/GarbageFoodMilitaryUSSR_01.et"
+    m_vPosition 1.825 0.173 1.127
+    m_vAngles 0 -116.833 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{B5E0034FBE276967}" {
+    m_Prefab "{CE5A6430C87F38AD}Prefabs/Compositions/Misc/CustomEntities/DestructionEntities/TentFIA_01_medical_CompositionDestruction.et"
+    m_vPosition 0 0 0
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{54E4705F180F7401}" {
+    m_Prefab "{DA242761FD59A978}Prefabs/Compositions/Misc/SubCompositions/Furniture/Bed_Blankets_USSR_01.et"
+    m_vPosition -2.385 0.167 -1.65
+    m_vAngles 0 92.206 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{6335CCF6D5E33C1D}" {
+    m_Prefab "{E44BFFEB602037B1}Prefabs/Compositions/Misc/SubCompositions/Furniture/Chair_Medical_USSR_01.et"
+    m_vPosition -2.31 0.186 0.177
+    m_vAngles 0 -11.986 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{900B38F23EBA4C40}" {
+    m_Prefab "{F4123D86F860B5E1}Prefabs/Props/Garbage/Medical/GarbageMedicalUSSR_02.et"
+    m_vPosition -1.699 0.191 0.859
+    m_vAngles 0 41.182 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{C9A78EAB799ADD88}" {
+    m_Prefab "{B444E8058F8819EF}PrefabsEditable/Arsenal/E_AmmoBoxArsenal_Medical_SKV.et"
+    m_vPosition -0.403 0.173 -2.36
+    m_vAngles 0 0.161 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{B883C2396BB4653D}" {
+    m_Prefab "{F161BC650B2BD9D4}PrefabsEditable/SupportStationSystems/E_SupportStationSystem_Heal.et"
+    m_vPosition 0 0 0
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   SCR_EditorLinkEntry "{1678017917D92E90}" {
+    m_Prefab "{7AAF6A77464FDD99}Prefabs/Structures/Military/Flags/SKV_FlagPole.et"
+    m_vPosition 4.5 0 4
+    m_vAngles 0 0 0
+    m_fScale 1
+   }
+   }
+  }
+ }
+}

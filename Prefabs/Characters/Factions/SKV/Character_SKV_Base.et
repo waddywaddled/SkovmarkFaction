@@ -1,0 +1,62 @@
+SCR_ChimeraCharacter : "{7A9EE19AB67B298B}Prefabs/Characters/Factions/INDFOR/FIA/Character_FIA_base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_CharacterFactionAffiliationComponent "{555C98D1CD949F3E}" {
+   "faction affiliation" "SKV"
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_sFaction "SKV"
+    m_aAuthoredLabels {
+     ENTITYTYPE_CHARACTER FACTION_SKV
+    }
+   }
+  }
+  SCR_CharacterInventoryStorageComponent "{520EA1D2DB118DAC}" {
+   components {
+    SCR_EquipmentStorageComponent "{56B49DA9722B635D}" {
+     InitialStorageSlots {
+      SCR_EquipmentStorageSlot WristwatchSlot {
+       Prefab "{61A705D76908160C}Prefabs/Items/Equipment/Watches/Watch_Orlik38/Watch_Orlik38.et"
+      }
+     }
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{6D5FEE1BED3CAD3A}Prefabs/Characters/HeadGear/SKV_Helmet_01.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{547DF3C519C63735}Prefabs/Characters/Uniforms/SKV_Jacket_01.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{3D1EF5516EEEF23C}Prefabs/Characters/Uniforms/SKV_Pants_01.et"
+    }
+    SCR_FeetLoadoutSlotInfo Boots {
+     Prefab "{F63640DD02EF3F44}Prefabs/Characters/Footwear/SKV_Boots_01.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{B0ACB31DC44C156A}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_Rifleman.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{EA249C2A7F45E9BE}" {
+     TargetStorage "Pants/SKV_Pants_01.et"
+     PrefabsToSpawn {
+      "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6043CE656B2E62D5}" {
+     TargetStorage "Jacket/SKV_Jacket_01.et"
+     PrefabsToSpawn {
+      "{983B57B8E95C1F52}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_FIA.et" "{7CEF68E2BC68CE71}Prefabs/Items/Equipment/Compass/Compass_Adrianov.et"
+     }
+    }
+   }
+  }
+ }
+}

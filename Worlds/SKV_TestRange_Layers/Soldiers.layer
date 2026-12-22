@@ -1,0 +1,92 @@
+GenericEntity : "{3D295D81BE1886F3}Prefabs/Props/Military/Arsenal/SKV_ArsenalBox_SkovmarkOnly.et" {
+ coords 1163.3 38 2844.43
+ {
+  GenericEntity {
+   ID "58C4C150A1D38A0E"
+   coords -0.521 0 0.866
+  }
+  GenericEntity {
+   ID "58C4C150A1D38BB7"
+   coords -0.247 0 1.268
+  }
+  GenericEntity {
+   ID "58C4C151D0FA1A0B"
+   coords 0.024 0 -1.045
+   {
+    GenericEntity {
+     ID "5A16CE5CB60D5910"
+     coords 0 0 0
+    }
+   }
+  }
+  GenericEntity {
+   ID "58C4C15078176DEE"
+   coords 0.7 0 -0.925
+  }
+  GenericEntity {
+   ID "58C4C15078176D65"
+   coords -1.205 0 -0.802
+  }
+  GenericEntity {
+   ID "58C4C150A1D38BFF"
+   coords 0.704 0 0.789
+  }
+  GenericEntity {
+   ID "58C4C150A1D38A73"
+   coords 0.184 0 0.946
+  }
+  GenericEntity {
+   ID "58C4C150A1D38B40"
+   coords 1.007 0 0.479
+  }
+  GenericEntity {
+   ID "58C4C151D0FA1B99"
+   coords -1.12 0 -0.094
+  }
+  GenericEntity {
+   ID "58C4C15078176D8B"
+   coords 0.517 0 0.494
+   {
+    DecalEntity {
+     ID "56DEFDB4A2C87F38"
+     coords 0 0 0
+    }
+   }
+  }
+ }
+}
+SCR_ChimeraCharacter : "{53AD9E7C380970CB}Prefabs/Characters/Factions/SKV/Character_SKV_Officer.et" {
+ coords 1156.764 38 2838.535
+ angles 0 180 0
+}
+SCR_ChimeraCharacter : "{62ABA51AD1F50043}Prefabs/Characters/Factions/SKV/Character_SKV_Medic.et" {
+ coords 1169.964 38 2838.535
+ angles 0 180 0
+}
+SCR_ChimeraCharacter : "{672B0CF0A5714B09}Prefabs/Characters/Factions/SKV/Character_SKV_SL.et" {
+ coords 1158.964 38 2838.535
+ angles 0 180 0
+}
+SCR_ChimeraCharacter : "{6B47B5E1115E7464}Prefabs/Characters/Factions/SKV/Character_SKV_Rifleman.et" {
+ coords 1161.164 38 2838.535
+ angles 0 180 0
+}
+SCR_ChimeraCharacter : "{75EE0B273D8AC8D6}Prefabs/Characters/Factions/SKV/Character_SKV_Crew.et" {
+ coords 1172.164 38 2838.535
+ angles 0 180 0
+}
+GenericEntity : "{7AAF6A77464FDD99}Prefabs/Structures/Military/Flags/SKV_FlagPole.et" {
+ coords 1153.229 36.872 2840.804
+}
+SCR_ChimeraCharacter : "{9B9F08162878B6F1}Prefabs/Characters/Factions/SKV/Character_SKV_AMG.et" {
+ coords 1165.564 38 2838.535
+ angles 0 180 0
+}
+SCR_ChimeraCharacter : "{A6E731192A00F898}Prefabs/Characters/Factions/SKV/Character_SKV_AT.et" {
+ coords 1167.764 38 2838.535
+ angles 0 180 0
+}
+SCR_ChimeraCharacter : "{FE8485276603F1C1}Prefabs/Characters/Factions/SKV/Character_SKV_MG.et" {
+ coords 1163.364 38 2838.535
+ angles 0 180 0
+}

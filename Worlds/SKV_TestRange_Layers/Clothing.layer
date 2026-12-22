@@ -1,0 +1,42 @@
+GameEntity : "{6D5FEE1BED3CAD3A}Prefabs/Characters/HeadGear/SKV_Helmet_01.et" {
+ coords 1180.000 38.050 2842.000
+}
+GameEntity : "{66E59B8A4382FB53}Prefabs/Characters/HeadGear/SKV_Helmet_Web_01.et" {
+ coords 1181.200 38.050 2842.000
+}
+GameEntity : "{139B28C1A8DE1D8A}Prefabs/Characters/HeadGear/SKV_Helmet_Scrim_01.et" {
+ coords 1182.400 38.050 2842.000
+}
+GameEntity : "{3BE2180E89045908}Prefabs/Characters/HeadGear/SKV_FieldHat_01.et" {
+ coords 1183.600 38.050 2842.000
+}
+GameEntity : "{55EB2D3A51C3B059}Prefabs/Characters/HeadGear/SKV_GarrisonCap_01.et" {
+ coords 1184.800 38.050 2842.000
+}
+GameEntity : "{547DF3C519C63735}Prefabs/Characters/Uniforms/SKV_Jacket_01.et" {
+ coords 1186.000 38.050 2842.000
+}
+GameEntity : "{3D1EF5516EEEF23C}Prefabs/Characters/Uniforms/SKV_Pants_01.et" {
+ coords 1181.200 38.050 2840.500
+}
+GenericEntity : "{F63640DD02EF3F44}Prefabs/Characters/Footwear/SKV_Boots_01.et" {
+ coords 1182.400 38.050 2840.500
+}
+GenericEntity : "{B0ACB31DC44C156A}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_Rifleman.et" {
+ coords 1184.800 38.050 2840.500
+}
+GenericEntity : "{3B0A299752AE392C}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_SMG.et" {
+ coords 1180.000 38.050 2839.000
+}
+GenericEntity : "{AC08574BE736D6D0}Prefabs/Characters/Backpacks/SKV_Backpack_01.et" {
+ coords 1183.600 38.050 2839.000
+}
+GenericEntity : "{13A23D4CA886AD73}Prefabs/Characters/Backpacks/SKV_MedicCase_01.et" {
+ coords 1184.800 38.050 2839.000
+}
+GenericEntity : "{EB69EDBD4FD9C818}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_Radio.et" {
+ coords 1186.000 38.050 2839.000
+}
+GenericEntity : "{4B5BAFBDB0034BF9}Prefabs/Characters/Vests/SKV_WaistBelt_01.et" {
+ coords 1183.600 38.050 2840.500
+}

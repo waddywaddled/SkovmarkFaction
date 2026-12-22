@@ -1,0 +1,30 @@
+SCR_AIGroup : "{9ECB85B3004070F7}Prefabs/Groups/SKV/Group_SKV_Base.et" {
+ ID "0000000000000001"
+ components {
+  SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+   m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+    m_Image "{C0EBA9F399F05442}UI/Textures/EditorPreviews/SKV/Groups/Group_SKV_MachineGunTeam.edds"
+    Name "Machine Gun Team"
+    m_aAutoLabels {
+     GROUPSIZE_SMALL
+    }
+    m_bUseUIInfoName 1
+    m_MilitarySymbol SCR_MilitarySymbol "{5DA097D8927620B3}" {
+     m_Identity INDFOR
+     m_Dimension LAND
+     m_Icons INFANTRY
+     m_Amplifier TEAM
+    }
+   }
+  }
+  SCR_GroupIdentityComponent "{56366C5C50AD3CF2}" {
+   m_MilitarySymbol SCR_MilitarySymbol "{56366C5C4E32A359}" {
+    m_Icons INFANTRY
+    m_Amplifier TEAM
+   }
+  }
+ }
+ m_aUnitPrefabSlots {
+  "{FE8485276603F1C1}Prefabs/Characters/Factions/SKV/Character_SKV_MG.et" "{9B9F08162878B6F1}Prefabs/Characters/Factions/SKV/Character_SKV_AMG.et"
+ }
+}
