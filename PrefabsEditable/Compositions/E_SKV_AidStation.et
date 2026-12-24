@@ -14,12 +14,6 @@ GenericEntity : "{3BA9D94C4EE9B33B}Prefabs/Compositions/Slotted/CompositionBase.
   }
   SCR_EditorLinkComponent "{50D0600EB5E2F200}" {
    m_aEntries {
-   SCR_EditorLinkEntry "{8CB1911DB1B6C177}" {
-    m_Prefab "{1359D393ED1D1A3F}Prefabs/Props/Garbage/Medical/GarbageMedicalUSSR_01.et"
-    m_vPosition 1.928 0.184 0.893
-    m_vAngles 0 -62.941 0
-    m_fScale 1
-   }
    SCR_EditorLinkEntry "{B7D9879327CA9B16}" {
     m_Prefab "{172DD50ACF177B9E}Prefabs/Props/Military/Furniture/ChairMilitary_USSR_01.et"
     m_vPosition 0.749 0.17 -2.182
@@ -38,12 +32,6 @@ GenericEntity : "{3BA9D94C4EE9B33B}Prefabs/Compositions/Slotted/CompositionBase.
     m_vAngles 0 -2.493 0
     m_fScale 1
    }
-   SCR_EditorLinkEntry "{C624CB352389466C}" {
-    m_Prefab "{B898D2A1F45058F6}Prefabs/Props/Garbage/Military/Food/GarbageFoodMilitaryUSSR_01.et"
-    m_vPosition 1.825 0.173 1.127
-    m_vAngles 0 -116.833 0
-    m_fScale 1
-   }
    SCR_EditorLinkEntry "{B5E0034FBE276967}" {
     m_Prefab "{CE5A6430C87F38AD}Prefabs/Compositions/Misc/CustomEntities/DestructionEntities/TentFIA_01_medical_CompositionDestruction.et"
     m_vPosition 0 0 0
@@ -60,12 +48,6 @@ GenericEntity : "{3BA9D94C4EE9B33B}Prefabs/Compositions/Slotted/CompositionBase.
     m_Prefab "{E44BFFEB602037B1}Prefabs/Compositions/Misc/SubCompositions/Furniture/Chair_Medical_USSR_01.et"
     m_vPosition -2.31 0.186 0.177
     m_vAngles 0 -11.986 0
-    m_fScale 1
-   }
-   SCR_EditorLinkEntry "{900B38F23EBA4C40}" {
-    m_Prefab "{F4123D86F860B5E1}Prefabs/Props/Garbage/Medical/GarbageMedicalUSSR_02.et"
-    m_vPosition -1.699 0.191 0.859
-    m_vAngles 0 41.182 0
     m_fScale 1
    }
    SCR_EditorLinkEntry "{C9A78EAB799ADD88}" {
@@ -87,6 +69,38 @@ GenericEntity : "{3BA9D94C4EE9B33B}Prefabs/Compositions/Slotted/CompositionBase.
     m_fScale 1
    }
    }
+  }
+ }
+ {
+  GenericEntity : "{1359D393ED1D1A3F}Prefabs/Props/Garbage/Medical/GarbageMedicalUSSR_01.et" {
+   ID "A27FFCC7AE090D23"
+   components {
+    Hierarchy "{A0CCEC108FF88C1D}" {
+     Enabled 1
+    }
+   }
+   coords 1.928 0.184 0.893
+   angles 0 -62.941 0
+  }
+  GenericEntity : "{B898D2A1F45058F6}Prefabs/Props/Garbage/Military/Food/GarbageFoodMilitaryUSSR_01.et" {
+   ID "87615D603DF75FC8"
+   components {
+    Hierarchy "{91AC6DD2ECDFA95C}" {
+     Enabled 1
+    }
+   }
+   coords 1.825 0.173 1.127
+   angles 0 -116.833 0
+  }
+  GenericEntity : "{F4123D86F860B5E1}Prefabs/Props/Garbage/Medical/GarbageMedicalUSSR_02.et" {
+   ID "A2C4FB68BDA0A8F1"
+   components {
+    Hierarchy "{095528EE2B48F493}" {
+     Enabled 1
+    }
+   }
+   coords -1.699 0.191 0.859
+   angles 0 41.182 0
   }
  }
 }

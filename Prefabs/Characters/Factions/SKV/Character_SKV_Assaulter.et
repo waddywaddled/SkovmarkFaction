@@ -1,0 +1,58 @@
+SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Character_SKV_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{1F6B90D24CE7A835}UI/Textures/EditorPreviews/SKV/Characters/Character_SKV_Assaulter.edds"
+    Name "Basic Assaulter"
+    Icon "{AE53796BC5D21A08}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_Rifleman.edds"
+    IconSetName ""
+    m_sFaction "SKV"
+    m_aAutoLabels {
+     SIZE_M ROLE_RIFLEMAN
+    }
+   }
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{31BAE03DDC9F1F88}Prefabs/Weapons/SMGs/SKV_SMG_CarlGustavM45.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Vest {
+     Prefab "{3B0A299752AE392C}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_SMG.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{EA249C2A7F45E9BE}" {
+     TargetStorage "Pants/SKV_Pants_01.et"
+     PrefabsToSpawn {
+      "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{575EA58E67448C2A}Prefabs/Items/Equipment/Flashlights/Flashlight_Soviet_01/Flashlight_Soviet_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6043CE656B2E62D5}" {
+     TargetStorage "Pants/SKV_Pants_01.et"
+    }
+    ItemsInitConfigurationItem "{D51E07B8A2F46C93}" {
+     TargetStorage "Vest/SKV_Webbing_01_SMG.et/FrontPouchL/SKV_FrontPouch_L_01.et"
+     PrefabsToSpawn {
+      "{F7F50B1D3D16F8B8}Prefabs/Weapons/Grenades/SKV_Grenade_01.et" "{F7F50B1D3D16F8B8}Prefabs/Weapons/Grenades/SKV_Grenade_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{1C54A8DB7473FC50}" {
+     TargetStorage "Vest/SKV_Webbing_01_SMG.et/SMGPouch/SKV_SMGPouch_01.et"
+     PrefabsToSpawn {
+      "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{0302CC08C5ACCA2B}" {
+     TargetStorage "Vest/SKV_Webbing_01_SMG.et/SMGPouch2/SKV_SMGPouch_02.et"
+     PrefabsToSpawn {
+      "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
+     }
+    }
+   }
+  }
+ }
+}

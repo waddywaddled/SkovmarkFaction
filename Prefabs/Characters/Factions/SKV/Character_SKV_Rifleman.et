@@ -4,7 +4,7 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
   SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
    m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
     m_Image "{ED4AF4738929B277}UI/Textures/EditorPreviews/SKV/Characters/Character_SKV_Rifleman.edds"
-    Name "#AR-Role_Rifleman"
+    Name "Basic Rifleman"
     Icon "{AE53796BC5D21A08}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_Rifleman.edds"
     IconSetName ""
     m_sFaction "SKV"
@@ -13,31 +13,42 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
     }
    }
   }
-  CharacterGrenadeSlotComponent "{520EA1D2F659CE6E}" {
-   WeaponTemplate "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
-  }
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
    WeaponTemplate "{0040BDB06F3ED0AE}Prefabs/Weapons/Rifles/SKV_Rifle_LAR_Late.et"
   }
-  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
-   Slots {
-    LoadoutSlotInfo Hat {
-     Prefab "{66E59B8A4382FB53}Prefabs/Characters/HeadGear/SKV_Helmet_Web_01.et"
-    }
-   }
-  }
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
-    ItemsInitConfigurationItem "{44053A4B253F50D3}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et"
+    ItemsInitConfigurationItem "{EA249C2A7F45E9BE}" {
+     TargetStorage "Pants/SKV_Pants_01.et"
      PrefabsToSpawn {
-      "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
+      "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{575EA58E67448C2A}Prefabs/Items/Equipment/Flashlights/Flashlight_Soviet_01/Flashlight_Soviet_01.et"
      }
     }
-    ItemsInitConfigurationItem "{C73BDB308F12B0D5}" {
-     TargetStorage "Jacket/SKV_Jacket_01.et"
+    ItemsInitConfigurationItem "{6043CE656B2E62D5}" {
+     TargetStorage "Pants/SKV_Pants_01.et"
+    }
+    ItemsInitConfigurationItem "{44053A4B253F50D3}" {
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01.et"
      PrefabsToSpawn {
-      "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+      "{F7F50B1D3D16F8B8}Prefabs/Weapons/Grenades/SKV_Grenade_01.et" "{F7F50B1D3D16F8B8}Prefabs/Weapons/Grenades/SKV_Grenade_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{9985BAC454BBBB45}" {
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchL/SKV_RiflePouch_L_01.et"
+     PrefabsToSpawn {
+      "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{4B162CEABCC55049}" {
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchR/SKV_RiflePouch_R_01.et"
+     PrefabsToSpawn {
+      "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{B7EA4720DBA83289}" {
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchR2/SKV_RiflePouch_R_02.et"
+     PrefabsToSpawn {
+      "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
      }
     }
    }

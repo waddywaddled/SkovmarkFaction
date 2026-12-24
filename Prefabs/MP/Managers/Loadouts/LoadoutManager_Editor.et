@@ -2,8 +2,13 @@ SCR_LoadoutManager : "{AA4E7419A1FF65B0}Prefabs/MP/Managers/Loadouts/LoadoutMana
  ID "56B2B47708C4F23A"
  m_aPlayerLoadouts {
   SCR_FactionPlayerLoadout "{70E74873B459B178}" {
-   m_sLoadoutName "#AR-Role_Rifleman"
+   m_sLoadoutName "Basic Rifleman"
    m_sLoadoutResource "{6B47B5E1115E7464}Prefabs/Characters/Factions/SKV/Character_SKV_Rifleman.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{5B3F82D7C16E904A}" {
+   m_sLoadoutName "Basic Assaulter"
+   m_sLoadoutResource "{8E2A51C7D3906BF4}Prefabs/Characters/Factions/SKV/Character_SKV_Assaulter.et"
    m_sAffiliatedFaction "SKV"
   }
   SCR_FactionPlayerLoadout "{43E3CFE3D64028C4}" {

@@ -35,7 +35,7 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{9CD897C315BB1C2A}" {
-     TargetStorage "Vest/SKV_Webbing_01_SMG.et"
+     TargetStorage "Vest/SKV_Webbing_01_SMG.et/SMGPouch/SKV_SMGPouch_01.et"
      PrefabsToSpawn {
       "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
      }

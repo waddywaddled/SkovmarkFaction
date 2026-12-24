@@ -47,9 +47,15 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{80C42EE2BDE12E38}" {
-     TargetStorage "Vest/SKV_Webbing_01_Radio.et"
+     TargetStorage "Vest/SKV_Webbing_01_Radio.et/RiflePouchL/SKV_RiflePouch_L_01.et"
      PrefabsToSpawn {
-      "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
+      "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{9DF6A3AC35204C7A}" {
+     TargetStorage "Vest/SKV_Webbing_01_Radio.et/RiflePouchR/SKV_RiflePouch_R_01.et"
+     PrefabsToSpawn {
+      "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
      }
     }
     ItemsInitConfigurationItem "{D343A8109A753C30}" {
