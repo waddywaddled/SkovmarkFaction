@@ -28,9 +28,6 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
   CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
    WeaponTemplate "{31BAE03DDC9F1F88}Prefabs/Weapons/SMGs/SKV_SMG_CarlGustavM45.et"
   }
-  CharacterWeaponSlotComponent "{520EA1D2F659CFDC}" {
-   WeaponTemplate "{60CB5DA2D6B53E09}Prefabs/Weapons/Handguns/SKV_Handgun_PPK.et"
-  }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
@@ -47,27 +44,21 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{80C42EE2BDE12E38}" {
-     TargetStorage "Vest/SKV_Webbing_01_Radio.et/RiflePouchL/SKV_RiflePouch_L_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_Radio.et/SMGPouch/SKV_SMGPouch_01.et"
      PrefabsToSpawn {
       "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
      }
     }
     ItemsInitConfigurationItem "{9DF6A3AC35204C7A}" {
-     TargetStorage "Vest/SKV_Webbing_01_Radio.et/RiflePouchR/SKV_RiflePouch_R_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_Radio.et/SMGPouch/SKV_SMGPouch_01.et"
      PrefabsToSpawn {
       "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
-     }
-    }
-    ItemsInitConfigurationItem "{D343A8109A753C30}" {
-     TargetStorage "Jacket/SKV_Jacket_01.et"
-     PrefabsToSpawn {
-      "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et" "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et"
      }
     }
     ItemsInitConfigurationItem "{70627FBE1B03EEB1}" {
      TargetStorage "Back/SKV_Backpack_01.et"
      PrefabsToSpawn {
-      "{540C08AD5F21A5FA}Prefabs/Items/Equipment/Radios/Radio_R148_FIA.et" "{243948B23D90BECB}Prefabs/Items/Equipment/Binoculars/Binoculars_B8/Binoculars_B8.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et" "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et"
+      "{7CE196E1C7C710FC}Prefabs/Items/Equipment/Radios/SKV_Radio_R148.et" "{243948B23D90BECB}Prefabs/Items/Equipment/Binoculars/Binoculars_B8/Binoculars_B8.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et" "{327103CB218E7CA1}Prefabs/Weapons/Flares/Flare_RSP30_white.et"
      }
     }
    }

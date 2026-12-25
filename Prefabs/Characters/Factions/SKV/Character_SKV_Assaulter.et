@@ -35,7 +35,7 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
      TargetStorage "Pants/SKV_Pants_01.et"
     }
     ItemsInitConfigurationItem "{D51E07B8A2F46C93}" {
-     TargetStorage "Vest/SKV_Webbing_01_SMG.et/FrontPouchL/SKV_FrontPouch_L_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_SMG.et/SMGPouch/SKV_SMGPouch_01.et"
      PrefabsToSpawn {
       "{F7F50B1D3D16F8B8}Prefabs/Weapons/Grenades/SKV_Grenade_01.et" "{F7F50B1D3D16F8B8}Prefabs/Weapons/Grenades/SKV_Grenade_01.et"
      }
@@ -47,7 +47,7 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
      }
     }
     ItemsInitConfigurationItem "{0302CC08C5ACCA2B}" {
-     TargetStorage "Vest/SKV_Webbing_01_SMG.et/SMGPouch2/SKV_SMGPouch_02.et"
+     TargetStorage "Vest/SKV_Webbing_01_SMG.et/SMGPouch/SKV_SMGPouch_01.et"
      PrefabsToSpawn {
       "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
      }

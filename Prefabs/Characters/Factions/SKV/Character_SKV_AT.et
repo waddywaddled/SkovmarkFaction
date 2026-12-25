@@ -38,25 +38,25 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{A358E35CC4DEE1CA}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchL/SKV_RiflePouch_L_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
      PrefabsToSpawn {
       "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
      }
     }
     ItemsInitConfigurationItem "{5AFEFA067377A22E}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchR/SKV_RiflePouch_R_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
      PrefabsToSpawn {
       "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
      }
     }
     ItemsInitConfigurationItem "{2594DE56C1A63F63}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchR2/SKV_RiflePouch_R_02.et"
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
      PrefabsToSpawn {
       "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
      }
     }
     ItemsInitConfigurationItem "{6E4FE35A734D9012}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
      PrefabsToSpawn {
       "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
      }

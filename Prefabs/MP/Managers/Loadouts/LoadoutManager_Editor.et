@@ -31,11 +31,6 @@ SCR_LoadoutManager : "{AA4E7419A1FF65B0}Prefabs/MP/Managers/Loadouts/LoadoutMana
    m_sLoadoutResource "{9B9F08162878B6F1}Prefabs/Characters/Factions/SKV/Character_SKV_AMG.et"
    m_sAffiliatedFaction "SKV"
   }
-  SCR_FactionPlayerLoadout "{B4D4D299790C56F7}" {
-   m_sLoadoutName "#AR-Role_AntiTank"
-   m_sLoadoutResource "{A6E731192A00F898}Prefabs/Characters/Factions/SKV/Character_SKV_AT.et"
-   m_sAffiliatedFaction "SKV"
-  }
   SCR_FactionPlayerLoadout "{E8539DA0C59224F1}" {
    m_sLoadoutName "#AR-Role_Medic"
    m_sLoadoutResource "{62ABA51AD1F50043}Prefabs/Characters/Factions/SKV/Character_SKV_Medic.et"

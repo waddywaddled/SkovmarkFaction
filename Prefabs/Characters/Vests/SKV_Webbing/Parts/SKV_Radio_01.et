@@ -1,0 +1,80 @@
+GenericEntity : "{09DEA8153A0C312D}Prefabs/Characters/Core/EquipmentPart_Base.et" {
+ ID "F9BE2049583B25B4"
+ components {
+  SoundComponent "{5B0C7E41A9D2F361}" {
+   Filenames {
+    "{EFFB3D8065A486E3}Sounds/Items/DeployableRadio/Items_DeployableRadio.acp"
+   }
+   DistanceManagement 0
+   IncludeInactive 1
+   SoundPoints {
+    SoundPointInfo RadioPosition {
+     Offset -0.129 0.3 0.106
+    }
+   }
+  }
+  SignalsManagerComponent "{5B0C7E41A9D2F362}" {
+  }
+  SCR_RestrictedDeployableSpawnPointComponent "{5B0C7E41A9D2F363}" {
+   m_sReplacementPrefab "{4E7B19C2D5A6083F}Prefabs/Systems/DeployableRadios/SKV_DeployableItemRadioReplacement_M60.et"
+   m_bDeleteWhenDestroyed 1
+   m_sSpawnPointPrefab "{35347E7AA6BDF8CE}Prefabs/MP/Spawning/ItemSpecifics/RestrictedDeployableSpawnPoint_Radio.et"
+   m_FactionKey "SKV"
+   m_eRespawnBudgetType SPAWNTICKET
+   m_iMaxRespawns 3
+   m_iRespawnGenerationAmount 1
+   m_bQueryFactionRadioRange 1
+   m_bQuerySpawnPoints 1
+   m_fQueryRadiusBases 80
+   m_fQueryRadiusSpawnPoints 80
+   m_fQueryRadiusCharacters 60
+   m_bQueryAllBases 1
+  }
+  ActionsManagerComponent "{51ECC3F9A783908F}" {
+   ActionContexts {
+    UserActionContext "{51ECC3F9A9EDCD79}" {
+     Position PointInfo "{51ECC3F9D658AE19}" {
+      Offset -0.129 0.16 0.106
+     }
+    }
+   }
+   additionalActions {
+    SCR_DeployableInventoryItemPickUpAction "{54F0841010A355F2}" : "{F39A4E9B190C1846}Prefabs/Characters/Core/Actions/PickUpItemAction.conf" {
+    }
+    SKV_DeployRadioAction "{5B0C7E41A9D2F364}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo UIInfo "{5B0C7E41A9D2F365}" {
+      Name "#AR-DeployableSpawnPoints_Deploy"
+     }
+     Duration 5
+    }
+    SCR_DismantleInventoryItemBaseAction "{5B0C7E41A9D2F366}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo UIInfo "{5B0C7E41A9D2F367}" {
+      Name "#AR-DeployableSpawnPoints_Dismantle"
+     }
+    }
+    SCR_ShowDeployableSpawnPointInfo "{5B0C7E41A9D2F368}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo UIInfo "{5B0C7E41A9D2F369}" {
+      Name "#AR-DeployableSpawnPoints_ShowRespawnInfo"
+     }
+    }
+    SCR_ToggleDeployableSpawnPointLoadoutAction "{5B0C7E41A9D2F36A}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo UIInfo "{5B0C7E41A9D2F36B}" {
+      Name "#AR-DeployableSpawnPoints_ToggleLoadouts"
+     }
+    }
+   }
+  }
+ }
+}

@@ -26,9 +26,6 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
    WeaponType MachineGun
    WeaponTemplate "{33D31C7B4B0568CE}Prefabs/Weapons/MachineGuns/SKV_MG_KgM21.et"
   }
-  CharacterWeaponSlotComponent "{520EA1D2F659CFDC}" {
-   WeaponTemplate "{60CB5DA2D6B53E09}Prefabs/Weapons/Handguns/SKV_Handgun_PPK.et"
-  }
   BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
    Slots {
     LoadoutSlotInfo Hat {
@@ -42,33 +39,27 @@ SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Charac
   SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
    InitialInventoryItems {
     ItemsInitConfigurationItem "{C0AAB54A7DFB68D1}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchL/SKV_RiflePouch_L_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
      PrefabsToSpawn {
       "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
      }
     }
     ItemsInitConfigurationItem "{DD61B8FD65DE7F50}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchR/SKV_RiflePouch_R_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
      PrefabsToSpawn {
       "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
      }
     }
     ItemsInitConfigurationItem "{314647093914A40A}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/RiflePouchR2/SKV_RiflePouch_R_02.et"
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
      PrefabsToSpawn {
       "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
      }
     }
     ItemsInitConfigurationItem "{B52ED32E4F772E39}" {
-     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01.et"
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
      PrefabsToSpawn {
       "{53A560626A9968E3}Prefabs/Weapons/Magazines/SKV_Magazine_762x51_LAR_20rnd.et"
-     }
-    }
-    ItemsInitConfigurationItem "{81E01E49702A13DC}" {
-     TargetStorage "Jacket/SKV_Jacket_01.et"
-     PrefabsToSpawn {
-      "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et" "{346C2F16577EB914}Prefabs/Weapons/Magazines/SKV_Magazine_9x18_PPK_7rnd.et"
      }
     }
    }

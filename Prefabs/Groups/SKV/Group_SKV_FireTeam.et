@@ -25,6 +25,6 @@ SCR_AIGroup : "{9ECB85B3004070F7}Prefabs/Groups/SKV/Group_SKV_Base.et" {
   }
  }
  m_aUnitPrefabSlots {
-  "{672B0CF0A5714B09}Prefabs/Characters/Factions/SKV/Character_SKV_SL.et" "{FE8485276603F1C1}Prefabs/Characters/Factions/SKV/Character_SKV_MG.et" "{A6E731192A00F898}Prefabs/Characters/Factions/SKV/Character_SKV_AT.et" "{6B47B5E1115E7464}Prefabs/Characters/Factions/SKV/Character_SKV_Rifleman.et"
+  "{672B0CF0A5714B09}Prefabs/Characters/Factions/SKV/Character_SKV_SL.et" "{FE8485276603F1C1}Prefabs/Characters/Factions/SKV/Character_SKV_MG.et" "{6B47B5E1115E7464}Prefabs/Characters/Factions/SKV/Character_SKV_Rifleman.et" "{6B47B5E1115E7464}Prefabs/Characters/Factions/SKV/Character_SKV_Rifleman.et"
  }
 }

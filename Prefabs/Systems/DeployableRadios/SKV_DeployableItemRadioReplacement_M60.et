@@ -1,0 +1,98 @@
+GenericEntity : "{4CC2C69DE1AEF103}Prefabs/Props/Core/DestructibleMultiPhase_Props_Base.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  FactionAffiliationComponent "{5B0C7E41A9D2F371}" {
+   "faction affiliation" "SKV"
+  }
+  MeshObject "{5872F0EB7FA40561}" {
+   Object "{6F904B957553E892}Assets/Characters/Vests/SKV_Radio_01/SKV_Radio_01_item.xob"
+  }
+  RigidBody "{5872F0EB7DFB5A9D}" {
+   Mass 4
+   ResponseIndex "MediumDestructible"
+   ModelGeometry 1
+   Static 1
+  }
+  SCR_DeployableInventoryItemReplacementComponent "{5B0C7E41A9D2F372}" {
+   m_vItemPosition PointInfo "{5B0C7E41A9D2F373}" {
+    Offset 0 0 0
+    Angles 0 0 0
+   }
+  }
+  SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" : "{76DA308CC9E2AB84}Prefabs/Props/Core/DestructionMultiPhase_Base.ct" {
+   Enabled 1
+   "Additional hit zones" {
+    SCR_HitZone Default {
+     MaxHealth 10000
+     "Melee multiplier" 3
+    }
+   }
+   m_fBaseHealth 500
+   m_DestroySpawnObjects {
+    SCR_DebrisSpawnable "{5B0C7E41A9D2F374}" {
+     m_vOffsetPosition -0.129 0.18 0.106
+     m_ModelPrefabs {
+      "{AE6DE9DEA19D68B7}Assets/Props/Debris/Metal/FragmentMetal_dbr_03.xob" "{D9678156553F87C7}Assets/Props/Debris/Metal/FragmentMetal_dbr_02.xob" "{1289157CC8B7D574}Assets/Props/Debris/Electronic/FragmentElectronic_dbr_04.xob" "{FB5A3E3C4774B157}Assets/Props/Debris/Electronic/FragmentElectronic_dbr_01.xob"
+     }
+     m_fMass 1.5
+     m_fLifetimeMax 6
+     m_fDamageToImpulse 0.3
+     m_fRandomVelocityLinear 1
+     m_eMaterialSoundType METAL_LIGHT
+    }
+    SCR_ParticleSpawnable "{5B0C7E41A9D2F375}" {
+     m_vOffsetPosition -0.129 0.1 0.106
+     m_Particle "{66DAEB775AA8CA4C}Particles/Props/Dest_Prop_Metal_Medium.ptc"
+    }
+   }
+   m_eMaterialSoundType METAL_LIGHT
+  }
+  PerceivableComponent "{5B0C7E41A9D2F376}" {
+   "Additional aim points" {
+    AimPoint "{5B0C7E41A9D2F377}" {
+     AimPointPosition PointInfo "{5B0C7E41A9D2F378}" {
+      Offset -0.129 0.18 0.106
+     }
+     AimpointChecked 1
+     VsibilityChecked 1
+     Dimension 0.15
+    }
+   }
+   IlluminationLvPerLight 4
+  }
+  RplComponent "{5624A88DC2D9928D}" {
+   Enabled 1
+   "Rpl State Override" Runtime
+  }
+  Hierarchy "{5B0C7E41A9D2F379}" {
+  }
+ }
+ {
+  $grp GenericEntity {
+   {
+    ID "5B0C7E41A9D2F371"
+    components {
+     MeshObject "{5B0C7E41A9D2F381}" {
+      Object "{E443663E5241622A}Assets/Items/Equipment/Maps/Map_Paper_01/Map_Paper_01_folded.xob"
+     }
+     Hierarchy "{5B0C7E41A9D2F391}" {
+     }
+    }
+    coords -0.4 0 0.12
+    angles 0 -80.006 0
+   }
+   {
+    ID "5B0C7E41A9D2F372"
+    components {
+     MeshObject "{5B0C7E41A9D2F382}" {
+      Object "{1094AFEF74D8E3E9}Assets/Items/Equipment/Compass/Compass_Adrianov/Compass_Adrianov.xob"
+     }
+     Hierarchy "{5B0C7E41A9D2F392}" {
+     }
+    }
+    coords -0.43 0.02 0.18
+    angles -1.494 84.634 0
+   }
+  }
+ }
+}
