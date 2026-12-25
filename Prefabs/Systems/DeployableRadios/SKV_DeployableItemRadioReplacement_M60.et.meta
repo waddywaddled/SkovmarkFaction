@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4E7B19C2D5A6083F}Prefabs/Systems/DeployableRadios/SKV_DeployableItemRadioReplacement_M60.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{1CE01789C5F263FB}Configs/Arsenal/SKV_ArsenalContent_SkovmarkOnly.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}

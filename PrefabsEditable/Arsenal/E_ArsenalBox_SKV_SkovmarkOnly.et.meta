@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{4310E8C2234CC9C6}PrefabsEditable/Arsenal/E_ArsenalBox_SKV_SkovmarkOnly.et"
+ Configurations {
+  EntityTemplateResourceClass PC {
+  }
+  EntityTemplateResourceClass XBOX_ONE : PC {
+  }
+  EntityTemplateResourceClass XBOX_SERIES : PC {
+  }
+  EntityTemplateResourceClass PS4 : PC {
+  }
+  EntityTemplateResourceClass PS5 : PC {
+  }
+  EntityTemplateResourceClass HEADLESS : PC {
+  }
+ }
+}

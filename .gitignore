@@ -1,11 +1,6 @@
-# Enfusion / Workbench cache & generated metadata
+# Enfusion / Workbench cache
+# (.meta files are tracked on purpose: they hold the resource IDs)
 .cache/
-*.meta
-*.c.meta
-*.edds.meta
-*.xob.meta
-*.ct.meta
-*.conf.meta
 
 # Logs, crash dumps, and temp files
 *.log

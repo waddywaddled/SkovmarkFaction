@@ -1,0 +1,17 @@
+MetaFileClass {
+ Name "{2F8773FD7828FBB0}Configs/EntityCatalog/SKV/Characters_EntityCatalog_SKV.conf"
+ Configurations {
+  CONFResourceClass PC {
+  }
+  CONFResourceClass XBOX_ONE : PC {
+  }
+  CONFResourceClass XBOX_SERIES : PC {
+  }
+  CONFResourceClass PS4 : PC {
+  }
+  CONFResourceClass PS5 : PC {
+  }
+  CONFResourceClass HEADLESS : PC {
+  }
+ }
+}
