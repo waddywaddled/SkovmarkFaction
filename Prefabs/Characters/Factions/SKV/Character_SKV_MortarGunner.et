@@ -1,0 +1,55 @@
+SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Character_SKV_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{4D02F80B2C377DC8}UI/Textures/EditorPreviews/SKV/Characters/Character_SKV_MortarGunner.edds"
+    Name "Mortar Gunner"
+    Icon "{FB48FAD32DA8BC91}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_AmmoBearer.edds"
+    IconSetName ""
+    m_sFaction "SKV"
+    m_aAuthoredLabels + {
+     TRAIT_SUPPRESSIVE
+    }
+    m_aAutoLabels {
+     SIZE_M ROLE_AMMOBEARER
+    }
+   }
+  }
+  SCR_CharacterRankComponent "{528E6D4286AA2D8F}" {
+   m_iRank CORPORAL
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{31BAE03DDC9F1F88}Prefabs/Weapons/SMGs/SKV_SMG_CarlGustavM45.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFB7}" {
+   WeaponTemplate "{2C7F2E20A4249439}Prefabs/Items/Equipment/Mortars/SKV_M2/SKV_Part_M2_Barrel.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Vest {
+     Prefab "{3B0A299752AE392C}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_SMG.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab "{1A577ED2D831A47D}Prefabs/Items/Equipment/Mortars/SKV_M2/SKV_Part_M2_Baseplate.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{16FB9E1A1A2FA0C1}" {
+     TargetStorage "Vest/SKV_Webbing_01_SMG.et/SMGPouch/SKV_SMGPouch_01.et"
+     PrefabsToSpawn {
+      "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et" "{C609266E4875D5F1}Prefabs/Weapons/Magazines/SKV_Magazine_9x19_CarlGustavM45_36rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{D6235B86B8700F49}" {
+     TargetStorage "Pants/SKV_Pants_01.et"
+     PrefabsToSpawn {
+      "{062E2F1D7F6739D6}Prefabs/Items/Equipment/Accessories/ETool_MPL50/ETool_MPL50_FreeRoamBuilding_Gadget.et" "{4C390A8B9C2E1348}Prefabs/Items/Equipment/BallisticTable/SKV_BallisticTable_M2.et"
+     }
+    }
+   }
+  }
+ }
+}

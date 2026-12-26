@@ -11,6 +11,11 @@ SCR_LoadoutManager : "{AA4E7419A1FF65B0}Prefabs/MP/Managers/Loadouts/LoadoutMana
    m_sLoadoutResource "{8E2A51C7D3906BF4}Prefabs/Characters/Factions/SKV/Character_SKV_Assaulter.et"
    m_sAffiliatedFaction "SKV"
   }
+  SCR_FactionPlayerLoadout "{47D942BE4C99BABB}" {
+   m_sLoadoutName "Rifle Grenadier"
+   m_sLoadoutResource "{71A5CB19C0181C98}Prefabs/Characters/Factions/SKV/Character_SKV_RifleGrenadier.et"
+   m_sAffiliatedFaction "SKV"
+  }
   SCR_FactionPlayerLoadout "{43E3CFE3D64028C4}" {
    m_sLoadoutName "#AR-Role_SquadLeader"
    m_sLoadoutResource "{672B0CF0A5714B09}Prefabs/Characters/Factions/SKV/Character_SKV_SL.et"
@@ -29,6 +34,21 @@ SCR_LoadoutManager : "{AA4E7419A1FF65B0}Prefabs/MP/Managers/Loadouts/LoadoutMana
   SCR_FactionPlayerLoadout "{FE91528525F6634F}" {
    m_sLoadoutName "#AR-Role_AssistantMachineGunner"
    m_sLoadoutResource "{9B9F08162878B6F1}Prefabs/Characters/Factions/SKV/Character_SKV_AMG.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{66A06AB511DC70AC}" {
+   m_sLoadoutName "Machine Gunner MG M/64"
+   m_sLoadoutResource "{DDCEF026BDFDB640}Prefabs/Characters/Factions/SKV/Character_SKV_MG64.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{2B5EED87C9A75E7D}" {
+   m_sLoadoutName "Mortar Gunner"
+   m_sLoadoutResource "{8DF5A9C3DDE65EF5}Prefabs/Characters/Factions/SKV/Character_SKV_MortarGunner.et"
+   m_sAffiliatedFaction "SKV"
+  }
+  SCR_FactionPlayerLoadout "{573082D2B0F46536}" {
+   m_sLoadoutName "Assistant Mortar Gunner"
+   m_sLoadoutResource "{9DC89D3776BA0741}Prefabs/Characters/Factions/SKV/Character_SKV_MortarAssistant.et"
    m_sAffiliatedFaction "SKV"
   }
   SCR_FactionPlayerLoadout "{E8539DA0C59224F1}" {

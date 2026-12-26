@@ -1,0 +1,38 @@
+SCR_ChimeraCharacter : "{6B47B5E1115E7464}Prefabs/Characters/Factions/SKV/Character_SKV_Rifleman.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{FC4E670A32BE3028}UI/Textures/EditorPreviews/SKV/Characters/Character_SKV_RifleGrenadier.edds"
+    Name "Rifle Grenadier"
+    Icon "{DDAEEF112BEBCF94}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_Grenadier.edds"
+    m_aAutoLabels {
+     SIZE_M ROLE_GRENADIER
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Back {
+     Prefab "{9727C1A638FEB3CA}Prefabs/Characters/Backpacks/SKV_EnergaCarrier_01.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{633AB261A5DB856C}" {
+     TargetStorage "Jacket/SKV_Jacket_01.et"
+     PrefabsToSpawn {
+      "{D16F138A239FF705}Prefabs/Weapons/Attachments/Underbarrel/SKV_UGL_Energa.et"
+     }
+    }
+    ItemsInitConfigurationItem "{CB631D2FAB291549}" {
+     TargetStorage "Back/SKV_EnergaCarrier_01.et"
+     PrefabsToSpawn {
+      "{E312E74B71327836}Prefabs/Weapons/Ammo/SKV_Ammo_RifleGrenade_Energa.et" "{E312E74B71327836}Prefabs/Weapons/Ammo/SKV_Ammo_RifleGrenade_Energa.et"
+     }
+    }
+   }
+  }
+ }
+}

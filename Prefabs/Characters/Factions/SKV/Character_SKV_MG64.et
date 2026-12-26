@@ -1,0 +1,59 @@
+SCR_ChimeraCharacter : "{F5A510044DE79EB4}Prefabs/Characters/Factions/SKV/Character_SKV_Base.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_Image "{2F94D83130E5BBEE}UI/Textures/EditorPreviews/SKV/Characters/Character_SKV_MG64.edds"
+    Name "Machine Gunner MG M/64"
+    Icon "{EF1F445746A3391A}UI/Textures/Editor/EditableEntities/Characters/EditableEntity_Character_MachineGunner.edds"
+    IconSetName ""
+    m_sFaction "SKV"
+    m_aAuthoredLabels + {
+     TRAIT_SUPPRESSIVE
+    }
+    m_aAutoLabels {
+     SIZE_M ROLE_MACHINEGUNNER
+    }
+   }
+  }
+  SCR_CharacterRankComponent "{528E6D4286AA2D8F}" {
+   m_iRank CORPORAL
+  }
+  CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
+   WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponType MachineGun
+   WeaponTemplate "{8CD95B6B2A6F9A3F}Prefabs/Weapons/MachineGuns/SKV_MG_MadsenSaetter.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{139B28C1A8DE1D8A}Prefabs/Characters/HeadGear/SKV_Helmet_Scrim_01.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{B0ACB31DC44C156A}Prefabs/Characters/Vests/SKV_Webbing/SKV_Webbing_01_Rifleman.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab "{AC08574BE736D6D0}Prefabs/Characters/Backpacks/SKV_Backpack_01.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{8BD129ED95C4D782}" {
+     TargetStorage "Vest/SKV_Webbing_01_Rifleman.et/FrontPouchL/SKV_FrontPouch_L_01_Rifleman.et"
+     PrefabsToSpawn {
+      "{72E64806FBFD59CF}Prefabs/Weapons/Magazines/SKV_Box_762x51_MadsenSaetter_100rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{3B6A9B8D702EA537}" {
+     TargetStorage "Back/SKV_Backpack_01.et"
+     PrefabsToSpawn {
+      "{72E64806FBFD59CF}Prefabs/Weapons/Magazines/SKV_Box_762x51_MadsenSaetter_100rnd.et" "{72E64806FBFD59CF}Prefabs/Weapons/Magazines/SKV_Box_762x51_MadsenSaetter_100rnd.et"
+     }
+    }
+   }
+  }
+ }
+}
